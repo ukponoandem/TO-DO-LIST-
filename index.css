@@ -1,0 +1,59 @@
+body{
+    background-color:azure;
+}
+.to-do-header{
+    margin-top: 7%;
+}
+.to-do-h1{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(77, 75, 75);
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.to-do-p{
+     text-align: center;
+    font-size: 10px;
+    color: rgb(77, 75, 75);
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+#task-input{
+   width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    border: solid 1px black;
+    background-color:azure;
+    font-size: 15px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.to-do-item{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 10px;
+margin-left: 80px;
+}
+
+.enter-button{
+     width: 80px;
+    padding: 8px;
+    border-radius: 6px;
+    background-color: green;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+.ul-text{
+    display: flex;
+justify-content: center;
+align-items: start;
+}
+#task-list{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(95, 93, 93);
+}
